@@ -2,7 +2,9 @@
 
 *DEMO VIDEOS AT THE BOTTOM*
 
-This app is designed to help people set encouraging goals that support physical and mental health. It has highly customizable settings to suite users' specific needs. Users create goals, set the specs, log progress and log mood and energy states throughout the day. Users can view their progress and statistics so they can learn about their habits.
+Welcome to Nourish Your Soul! The customizable healthy habits tracking app designed to support your mental and physical health in the way that you want to be supported!
+
+This app is designed to help people set encouraging goals across eight wellness domains that cover mental, physical and emotional health. It has highly customizable settings to suite users' specific needs. Users create goals, set the specs, log progress and log mood and energy states throughout the day. Users can view their progress and statistics so they can learn about their habits.
 
 NOURISH YOUR SOUL
 >Healthy Habits App
