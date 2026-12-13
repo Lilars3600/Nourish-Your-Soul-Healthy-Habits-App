@@ -27,3 +27,12 @@ In the goals sections, users can set new goals or edit their current goals. With
 
 SETTINGS
 This is where users can set up the app to work for them. Users can set the 'week start day' and 'day cut off time' specific to their schedule. They can also customize their daily log view, welcome pop up options, motivational messages, and congratulatory pop up options. Settings is also where users can enable the cycle tracker or not. There is an 'appearance theme' option where users choose between 'light pastel' and 'dark mode.' If the user want to clear their data, they can do so, and, they can also export their data at any point.
+
+Demo Videos
+https://github.com/user-attachments/assets/1b6a62f5-e001-4bf8-98f1-ad93241e91e4
+https://github.com/user-attachments/assets/e2a51056-c478-4de5-98f6-0d9fe1ca25ac
+https://github.com/user-attachments/assets/4d9f7dd9-85c2-4e7f-b898-977cc3c89147
+https://github.com/user-attachments/assets/44190a9f-317e-48a3-92a7-ced7439db4ef
+https://github.com/user-attachments/assets/6774f7b1-585f-4fd3-a4eb-8e0e370771c4
+
+
